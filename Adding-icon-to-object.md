@@ -1,4 +1,4 @@
-Icon can be used to represent object in players inventory or NPC in dialogue window.
+Icon can be used to represent object in the players inventory or NPC in dialogue window.
 1. Import the icon into the Icons folder.
 2. Convert the icon into a 2d sprite.
     1. Select it in the folder and in the Inspector, in the field "Type", choose '2D Sprite'.
