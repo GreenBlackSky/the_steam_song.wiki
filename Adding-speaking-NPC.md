@@ -1,4 +1,4 @@
-Our game need someone to speak to.
+Our players need someone to speak with.
 1. Add a model to the game. Mesh, material, animation, you know the drill.
 2. Add an icon to the NPC (See [Add new icon to object in game](https://github.com/GreenBlackSky/pipe_quest/wiki/Adding-icon-to-object) )
 3. Add "Talkable.cs" to the object in the inspector via "Add component" button, or drug'n'drop.
